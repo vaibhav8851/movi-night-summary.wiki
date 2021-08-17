@@ -1,0 +1,1 @@
+# I watched sheesha which is a biopic on capt Vikram Batra this movie is really a life-changing movie for me he is a true legend and a fighter as movie inspired me don't ever sacrifice with your dream not for anyone as I want to become a data scientist because I know I am good in it if not practice makes a man perfect so this is my best motivational real-life movie
